@@ -1,0 +1,5 @@
+CustomerID,PlanName,Amount,BillingCycle
+1,Basic,10,Monthly
+2,Pro,25,Monthly
+3,Basic,10,Monthly
+3,Pro,25,Monthly
